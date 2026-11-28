@@ -7,12 +7,12 @@ import { allProjects } from "@/lib/projects"
 export const metadata: Metadata = {
   title: "Software Engineering Projects",
   description:
-    "Explore full-stack, AI, Next.js, React, FastAPI, and creative web projects built by software engineer Aniruddha Chaudhari.",
+    "Explore full-stack, Web3, and real-time web projects built by full-stack developer Arin Kumar Joshi.",
   alternates: { canonical: "/projects" },
   openGraph: {
-    title: "Software Engineering Projects | Aniruddha Chaudhari",
+    title: "Software Engineering Projects | Arin Kumar Joshi",
     description:
-      "A collection of full-stack, AI, Next.js, React, FastAPI, and interactive web projects by Aniruddha Chaudhari.",
+      "A collection of full-stack, Web3, and interactive web projects by Arin Kumar Joshi.",
     url: "/projects",
     type: "website",
   },

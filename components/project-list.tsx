@@ -143,7 +143,7 @@ export function ProjectList({ projects, all, highlight, onPull }: Props) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img className="idx-thumb" src={p.image} alt="" loading="lazy" />
               <Link className="idx-name" href={`/projects/${projectSlug(p.title)}`}>
-                <span className="dot" data-live={live} title={live ? "Live" : "Code only"} />
+                <span className="dot" data-live={live} title={live ? "Live" : p.repo ? "Code only" : "Project"} />
                 {p.title}
               </Link>
               <div className="idx-text">

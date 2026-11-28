@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 
   const slug = projectSlug(project.title)
   const stack = project.tags.slice(0, 4).map(tagLabel).join(", ")
-  const description = project.description || `${project.title}, a software project built with ${stack} by Aniruddha Chaudhari.`
+  const description = project.description || `${project.title}, a software project built with ${stack} by ${SITE.name}.`
   const image = project.image ? [{ url: project.image, alt: `${project.title} project preview` }] : undefined
 
   return {
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     description,
     alternates: { canonical: `/projects/${slug}` },
     openGraph: {
-      title: `${project.title} | Aniruddha Chaudhari`,
+      title: `${project.title} | ${SITE.name}`,
       description,
       url: `/projects/${slug}`,
       type: "article",
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     },
     twitter: {
       card: "summary_large_image",
-      title: `${project.title} | Aniruddha Chaudhari`,
+      title: `${project.title} | ${SITE.name}`,
       description,
       images: project.image ? [project.image] : undefined,
     },

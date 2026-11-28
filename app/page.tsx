@@ -5,30 +5,30 @@ import { ContactDialog } from "@/components/contact-dialog"
 import { CopyEmailButton } from "@/components/copy-email-button"
 import { DeskFigure } from "@/components/desk-figure"
 import { GearsFigure } from "@/components/gears-figure"
-import { ArrowIcon, GitHubIcon, LinkedInIcon } from "@/components/icons"
+import { ArrowIcon, GitHubIcon, XIcon } from "@/components/icons"
 import { ProjectCards } from "@/components/project-cards"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { getContributionGraph } from "@/lib/contributions"
 import { featuredProjects } from "@/lib/projects"
-import { ABOUT, SITE } from "@/lib/site"
+import { ABOUT, EDUCATION, EXPERIENCE, SITE } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: { absolute: SITE.title },
   description:
-    "Portfolio of Aniruddha Chaudhari, a software engineer building full-stack web applications with Next.js, React, FastAPI, AI, and modern cloud technologies.",
+    "Portfolio of Arin Kumar Joshi, a full-stack developer building web applications with Next.js, React, TypeScript, Node.js, Prisma, PostgreSQL, MongoDB, and Solana.",
   alternates: { canonical: "/" },
   openGraph: {
     title: SITE.title,
     description:
-      "Explore software engineering projects by Aniruddha Chaudhari built with Next.js, React, FastAPI, AI, and modern web technologies.",
+      "Explore full-stack and Web3 projects by Arin Kumar Joshi, built with Next.js, React, TypeScript, Node.js, Prisma, and Solana.",
     url: "/",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: SITE.title,
-    description: "Software engineering portfolio featuring full-stack, AI, Next.js, React, and FastAPI projects.",
+    description: "Full-stack developer portfolio featuring Next.js, React, TypeScript, Node.js, and Solana projects.",
   },
 }
 
@@ -43,16 +43,22 @@ export default async function HomePage() {
         <section className="hero">
           <div className="hero-text">
             <div>
-              <h1>{SITE.name}</h1>
-              <p className="role">{SITE.role}</p>
+              <div className="hero-id">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="avatar" src="/images/arin.jpg" alt="Arin Kumar Joshi" width={64} height={64} />
+                <div>
+                  <h1>{SITE.name}</h1>
+                  <p className="role">{SITE.role}</p>
+                </div>
+              </div>
               <p className="lede">{SITE.lede}</p>
             </div>
             <div className="actions">
               <a className="btn btn-solid" href="#projects">
                 View projects
               </a>
-              <a className="btn" href={SITE.cv} target="_blank" rel="noopener">
-                Download CV
+              <a className="btn" href="#contact">
+                Get in touch
               </a>
             </div>
           </div>
@@ -65,9 +71,9 @@ export default async function HomePage() {
               </a>
             </li>
             <li>
-              <a href={SITE.linkedin} target="_blank" rel="noopener">
-                <LinkedInIcon />
-                LinkedIn
+              <a href={SITE.x} target="_blank" rel="noopener">
+                <XIcon />
+                X
               </a>
             </li>
             <li>
@@ -77,16 +83,6 @@ export default async function HomePage() {
         </section>
 
         <section className="rows" id="about" aria-label="About">
-          <div className="row">
-            <h2>Currently</h2>
-            <p>
-              {ABOUT.currently.text}
-              <a href={ABOUT.currently.link.href} target="_blank" rel="noopener">
-                {ABOUT.currently.link.label}
-              </a>
-              {ABOUT.currently.after}
-            </p>
-          </div>
           <div className="row">
             <h2>Focus</h2>
             <p>{ABOUT.focus}</p>
@@ -98,6 +94,39 @@ export default async function HomePage() {
                 <span key={s}>{s}</span>
               ))}
             </p>
+          </div>
+          <div className="row">
+            <h2>Experience</h2>
+            <ul className="xp">
+              {EXPERIENCE.map((job) => (
+                <li key={job.company}>
+                  <p className="xp-role">
+                    <span>
+                      <b>{job.role}</b> ·{" "}
+                      {job.href ? (
+                        <a href={job.href} target="_blank" rel="noopener">
+                          {job.company}
+                        </a>
+                      ) : (
+                        job.company
+                      )}
+                    </span>
+                    <span className="xp-period">{job.period}</span>
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="row">
+            <h2>Education</h2>
+            <div className="xp">
+              <p className="xp-role">
+                <span>
+                  <b>{EDUCATION.degree}</b> · {EDUCATION.school}
+                </span>
+                <span className="xp-period">{EDUCATION.period}</span>
+              </p>
+            </div>
           </div>
         </section>
 
@@ -124,14 +153,14 @@ export default async function HomePage() {
         <section className="block contact" id="contact">
           <div className="contact-text">
             <div>
-              <h2 className="contact-line">Open for freelance projects.</h2>
-              <p className="contact-note">Websites, web apps and AI features, from the first sketch to launch. Tell me what you&apos;re building.</p>
+              <h2 className="contact-line">Open to new opportunities.</h2>
+              <p className="contact-note">Internships, freelance projects, or just a good conversation about building things. Tell me what you&apos;re working on.</p>
             </div>
             <div className="contact-alt">
               <ContactDialog email={SITE.email} />
               <CopyEmailButton email={SITE.email} social />
-              <a className="social-btn" href={SITE.linkedin} target="_blank" rel="noopener">
-                LinkedIn
+              <a className="social-btn" href={SITE.x} target="_blank" rel="noopener">
+                X
               </a>
             </div>
           </div>

@@ -17,6 +17,7 @@ const projects = data.projects as Project[]
 const TAG_LABEL: Record<string, string> = {
   nextjs: "Next.js",
   tailwindcss: "Tailwind",
+  tailwind: "Tailwind",
   fastapi: "FastAPI",
   react: "React",
   gemini: "Gemini",
@@ -31,6 +32,21 @@ const TAG_LABEL: Record<string, string> = {
   langchain: "LangChain",
   javascript: "JavaScript",
   typescript: "TypeScript",
+  prisma: "Prisma",
+  postgresql: "PostgreSQL",
+  solana: "Solana",
+  cloudinary: "Cloudinary",
+  vite: "Vite",
+  "socket.io": "Socket.IO",
+  clerk: "Clerk",
+  web3: "Web3",
+  python: "Python",
+  whisper: "Whisper",
+  tkinter: "Tkinter",
+  cli: "CLI",
+  oauth2: "OAuth2",
+  java: "Java",
+  dsa: "DSA",
 }
 
 const tagKey = (t: string) => {

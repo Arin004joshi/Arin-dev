@@ -46,8 +46,8 @@ export function SiteHeader({ current }: { current?: "projects" }) {
 
   return (
     <header className="top" data-scrolled={scrolled ? "" : undefined}>
-      <Link className="brand" href="/#top" aria-label="Aniruddha Chaudhari, home">
-        <span>aniruddha.dev</span>
+      <Link className="brand" href="/#top" aria-label="Arin Kumar Joshi, home">
+        <span>arin.dev</span>
       </Link>
       <nav>
         <Link href="/projects" aria-current={current === "projects" ? "page" : undefined}>

@@ -1,4 +1,4 @@
-# Aniruddha Chaudhari: portfolio
+# Arin Kumar Joshi: portfolio
 
 Next.js 16 (App Router, TypeScript) with an isometric theme.
 
@@ -16,7 +16,6 @@ npm run build && npm start
 - `lib/`: site constants, project and contribution helpers.
 - `data/`: `projects.json` (edit this to change the project list) and `contributions.json` (GitHub activity snapshot).
 - `public/`: images, favicon, `og.png`, `robots.txt`.
-- `archive/`: the previous dither version and the static-page generator, zipped for reference.
 
 Set `NEXT_PUBLIC_SITE_URL` to the production origin so link previews use absolute URLs.
 
@@ -28,4 +27,4 @@ Set `NEXT_PUBLIC_SITE_URL` to the production origin so link previews use absolut
 
 ## Contact form
 
-The freelance form on the home page sends through [Web3Forms](https://web3forms.com). Create a free access key for your email, then set it as `NEXT_PUBLIC_WEB3FORMS_KEY` (in `.env.local` and in the Vercel project settings). Without the key the form falls back to opening an email draft.
+The contact form on the home page sends through [Web3Forms](https://web3forms.com). Create a free access key for your email, then set it as `NEXT_PUBLIC_WEB3FORMS_KEY` (in `.env.local` and in the Vercel project settings). Without the key the form falls back to opening an email draft.

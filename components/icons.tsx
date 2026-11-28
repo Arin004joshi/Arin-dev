@@ -42,6 +42,14 @@ export function GitHubIcon() {
   )
 }
 
+export function XIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.23l-4.88-6.38L6.5 22H3.37l7.24-8.28L2.4 2h6.39l4.41 5.83L18.9 2zm-1.09 17.84h1.72L7.29 4.05H5.44l12.37 15.79z" />
+    </svg>
+  )
+}
+
 export function LinkedInIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">

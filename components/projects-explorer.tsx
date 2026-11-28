@@ -65,8 +65,8 @@ export function ProjectsExplorer({ projects }: { projects: Project[] }) {
           </Link>
           <h1>Software engineering projects</h1>
           <p>
-            Full-stack, AI, and interactive web projects built with technologies including Next.js, React, FastAPI, Gemini,
-            Three.js, MongoDB, Qdrant, and Pinecone.
+            Full-stack, Web3, and real-time projects built with technologies including Next.js, React, TypeScript, Node.js,
+            Prisma, PostgreSQL, MongoDB, Solana, and Socket.IO.
           </p>
         </div>
         <figure

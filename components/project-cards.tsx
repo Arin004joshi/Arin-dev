@@ -19,7 +19,7 @@ export function ProjectCards({ projects }: { projects: Project[] }) {
               </Link>
               <span className="card-status" data-live={live}>
                 <span className="dot" data-live={live} />
-                {live ? "Live" : "Code only"}
+                {live ? "Live" : p.repo ? "Code only" : "Project"}
               </span>
             </div>
             <p className="card-desc">{sentence(p.description)}</p>
