@@ -23,7 +23,7 @@ export const SITE = {
     "Node.js",
     "Solana",
   ],
-  email: "arinkumarjoshi@gmail.com",
+  email: "arinkumarjoshi2004@gmail.com",
   cv: "",
   github: "https://github.com/Arin004joshi",
   githubUser: "Arin004joshi",
